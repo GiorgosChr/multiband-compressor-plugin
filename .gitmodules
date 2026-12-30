@@ -1,0 +1,7 @@
+[submodule "libs/JUCE"]
+	path = libs/JUCE
+	url = https://github.com/juce-framework/JUCE.git
+	shallow = true
+[submodule "libs/plugin-core"]
+	path = libs/plugin-core
+	url = https://github.com/GiorgosChr/plugin-core.git

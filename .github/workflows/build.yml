@@ -1,0 +1,16 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write   # the release job attaches binaries to tags
+
+jobs:
+  plugin:
+    uses: GiorgosChr/plugin-core/.github/workflows/plugin.yml@main
+    with:
+      target: multiband-compressor-plugin
