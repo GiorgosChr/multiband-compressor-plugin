@@ -31,7 +31,7 @@ cmake --build build --config Release --parallel
 
 The plugins appear under `build/multiband-compressor-plugin_artefacts/Release`. Add `-DPC_COPY_PLUGINS=ON` to the first `cmake` command to install them into your user plugin folders as well.
 
-On Linux, install JUCE's dependencies first: `libasound2-dev libfreetype-dev libfontconfig1-dev libx11-dev libxcomposite-dev libxcursor-dev libxext-dev libxinerama-dev libxrandr-dev libxrender-dev`.
+On Linux, install JUCE's dependencies first: `libasound2-dev libfreetype-dev libfontconfig1-dev libx11-dev libxcomposite-dev libxcursor-dev libxext-dev libxi-dev libxinerama-dev libxrandr-dev libxrender-dev`.
 
 ## Test
 

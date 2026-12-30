@@ -12,6 +12,7 @@ Up to six bands of compression, expansion and upward compression. See [parameter
 | Drag a divider | Move the crossover |
 | Drag a band up or down | Its level (Cmd/Ctrl for fine steps) |
 | Double-click, or right-click > Split | Split the band there |
+| Scroll wheel | Zoom the level scale |
 | Right-click > Remove band | Merge it with its neighbour |
 
 The coloured line is a band's level, the red line shows it with the momentary gain change.
